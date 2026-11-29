@@ -1,6 +1,6 @@
 pkgbase = gridcraft-appimage
 	pkgdesc = An open-source, clean-room spreadsheet (Microsoft Excel-style)
-	pkgver = 0.19.1
+	pkgver = 0.20.0
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = gridcraft-appimage
 	provides = gridcraft
 	conflicts = gridcraft-bin
 	options = !strip
-	source = https://github.com/storytold/gridcraft/releases/download/v0.19.1/gridcraft-0.19.1-linux-x86_64.AppImage
+	source = https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.AppImage
 	source = ai.storyteller.gridcraft.svg
-	sha256sums = 5b1ce10ad6c7a2d389249dfd259010014a85fce1aa42c627fc4cda571671e221
+	sha256sums = 1dbbf8f11a7a3af6dff2b7d094107a26e2ff2a5014d5fb9a9553707c0f1d2235
 	sha256sums = 2d01fc6ca9a01f0dc03d68531b65648ffba8185409f7dbd54662d3e38b56a97f
 
 pkgname = gridcraft-appimage
