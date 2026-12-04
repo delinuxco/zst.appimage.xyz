@@ -1,6 +1,6 @@
 pkgbase = pdfcraft-appimage
 	pkgdesc = The PDF workbench; an open-source, clean-room reimplementation of Adobe Acrobat
-	pkgver = 0.23.0
+	pkgver = 0.23.2
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = pdfcraft-appimage
 	provides = pdfcraft
 	conflicts = pdfcraft-bin
 	options = !strip
-	source = https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.AppImage
+	source = https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage
 	source = ai.storyteller.pdfcraft.svg
-	sha256sums = c5d3474aa214213c480deab0f611670789317b22dc308c1778037455fa68dfaa
+	sha256sums = 8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459
 	sha256sums = fc411753078882e822a8ed6ecff6505dca0550f832c08a4a4468bea1e632bdb1
 
 pkgname = pdfcraft-appimage
