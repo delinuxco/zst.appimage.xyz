@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=ladybird-appimage
 _pkgname=ladybird
-pkgver="2026.48.2"
+pkgver="2026.49.0"
 pkgrel=1
 pkgdesc="Ladybird is a new browser engine built from scratch."
 arch=('x86_64')
@@ -50,7 +50,7 @@ options=(!strip)
 
 # All source files in root directory of PKGBUILD must be listed and with corresponding sha256/md5 sums
 source=("${_source_url}")
-sha256sums=('87248c93e29be401bb642d91d13c0ba71fae580f582f315112b9d31f267a46e0')
+sha256sums=('a3c9e3c5757b566f6d2b3b2b37c2bdc25a3aa6fb871deadbfbb2d977717cf135')
 
 prepare() {
 
