@@ -5,22 +5,22 @@
 # Replace these values with your specific application details.
 ###############################################################################
 pkgname=freecad-appimage
-_pkgname=appname
+_pkgname=freecad
 pkgver="26.3"
 pkgrel=1
 pkgdesc="Your own 3D Parametric Modeler"
 arch=('x86_64')
-url="https://www.freecad.org//"
-license=('GPL-3.0-or-later') # Replace with actual license
-provides=('your-app-name')
-conflicts=('your-app-name')
+url="https://www.freecad.org/"
+license=('LGPL-2.1') # Replace with actual license
+provides=('freecad')
+conflicts=('freecad-bin')
 
 # The filename as it appears in the download URL (e.g., app-1.0.0-x86_64.AppImage)
-_appimage_filename="your-app-${pkgver}-x86_64.AppImage"
+_appimage_filename="FreeCAD_${pkgver}-Linux-x86_64.AppImage"
 
 # The source URL to download AppImage
-_source_url="https://example.com/downloads/your-app-${pkgver}-x86_64.AppImage"
-#           https://github.com/FreeCAD/FreeCAD/releases/download/1.1.3/FreeCAD_1.1.3-Linux-x86_64-py311.AppImage
+_source_url="https://github.com/FreeCAD/FreeCAD/releases/download/${pkgver}/FreeCAD_${pkgver}-Linux-x86_64.AppImage"
+#            https://github.com/FreeCAD/FreeCAD/releases/download/26.3/FreeCAD_26.3-Linux-x86_64.AppImage
 
 # Where the file will live in your system (Standard is /opt/appimages/)
 _install_dir="/opt/appimages"
@@ -28,16 +28,15 @@ _install_path="${_install_dir}/${_pkgname}.AppImage"
 
 # Inside the AppImage, what is the name of the .desktop file?
 # Usually it matches the app name, e.g., 'org.kde.kcalc.desktop'
-_desktop_file="your-app.desktop"
+_desktop_file="org.freecad.FreeCAD.desktop"
 
 # Inside the AppImage, what is the name of the icon file?
-_icon_file="your-app.svg"
+_icon_file="org.freecad.FreeCAD.svg"
 ###############################################################################
 
 depends=(
     'fuse2'
     'fuse3'
-    'libxcrypt-compat' # Often needed for older AppImages on Arch but can removed for newer AppImages
 )
 
 makedepends=(
@@ -51,7 +50,7 @@ options=(!strip)
 
 # All source files in root directory of PKGBUILD must be listed and with corresponding sha256/md5 sums
 source=("${_source_url}")
-sha256sums=('sha256sum_goes_here')
+sha256sums=('e2028091b1e4168ce75f62f49e9a6694932f7865911a712efed1368ee96c39b2')
 
 prepare() {
 
@@ -75,7 +74,7 @@ prepare() {
   # 4. CRITICAL: Rewrite the .desktop file to point to new path
   #    This rewrites the 'Exec' line so it will execute the AppImage from /opt/appimages/
   #    If the .desktop and svg files will be provided in the PKGBUILD directory, comment out the next two lines that start with "desktop-file-edit".
-    desktop-file-edit --set-key=Exec --set-value="${_install_path} %U" "squashfs-root/assets/launchers/${_desktop_file}"
+    desktop-file-edit --set-key=Exec --set-value="env QT_SCALE_FACTOR=1.2 ${_install_path} %F" "squashfs-root/assets/launchers/${_desktop_file}"
     desktop-file-edit --set-key=TryExec --set-value="${_install_path}" "squashfs-root/assets/launchers/${_desktop_file}"
   fi
 }
