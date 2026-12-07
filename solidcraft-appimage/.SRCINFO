@@ -1,6 +1,6 @@
 pkgbase = solidcraft-appimage
 	pkgdesc = Open-source parametric CAD, built in Rust.
-	pkgver = 0.55.0
+	pkgver = 0.57.0
 	pkgrel = 1
 	url = https://solidcraft.io/
 	arch = x86_64
@@ -13,9 +13,9 @@ pkgbase = solidcraft-appimage
 	conflicts = solidcraft
 	conflicts = solidcraft-bin
 	options = !strip
-	source = https://github.com/tangency-labs/solidcraft/releases/download/v0.55.0/solidcraft-0.55.0-linux-x86_64.AppImage
+	source = https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-x86_64.AppImage
 	source = ai.storyteller.solidcraft.svg
-	sha256sums = 4cc1730380ef238b53f91cabfa125a10d3deeed9721ebdac9bb08e39682ba5d2
+	sha256sums = 52198bb1d9dcd5ab13494951ba69552eac452938552faea748c619dd3b04a85b
 	sha256sums = 73c93b0149cdbb59df4563744b56f9d51242c8b75f3b3144d70726c48dfc895b
 
 pkgname = solidcraft-appimage
