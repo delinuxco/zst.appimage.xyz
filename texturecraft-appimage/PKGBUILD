@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=texturecraft-appimage
 _pkgname=texturecraft
-pkgver="0.6.1"
+pkgver="0.7.1"
 pkgrel=1
 pkgdesc="3D texture painting; an open-source, modern texture painting application, built in pure Rust"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '904760016fd374bf09fd1b4a3c8401cbc7e6bc3cbc0d4427e374b9bf81316ca6'
+    '44d4fb5ed1a0f780ce45f25b81e7e6876303231955cad28f402be29507cf0418'
     '76f7c229670be554eaa0e4d0746d329d5c3671fb13ebcfd4bc85469bc118255d'
 )
 
