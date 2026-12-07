@@ -1,0 +1,20 @@
+pkgbase = craft-anything-appimage
+	pkgdesc = See how any website, app or game works, then have AI build your own version;
+	pkgver = 0.6.1
+	pkgrel = 1
+	url = https://getartcraft.com/
+	arch = x86_64
+	license = apache-2.0
+	license = MIT
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = anicraft
+	conflicts = anicraft-bin
+	options = !strip
+	source = https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.AppImage
+	source = ai.storyteller.craft-anything.svg
+	sha256sums = 7eadde1d74ab42cc838862fe3f831e3cf3c9fa6ba5e2bf04e2824bbc47146134
+	sha256sums = c7fd974815632434ffabad0c82c1f122caa84361d62a7c454be9a575aa13fb26
+
+pkgname = craft-anything-appimage
