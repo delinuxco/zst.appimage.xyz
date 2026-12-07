@@ -1,0 +1,20 @@
+pkgbase = materialcraft-appimage
+	pkgdesc = Procedural materials; an open-source, node-based material designer
+	pkgver = 0.5.0
+	pkgrel = 1
+	url = https://getartcraft.com/
+	arch = x86_64
+	license = apache-2.0
+	license = MIT
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = materialcraft
+	conflicts = materialcraft-bin
+	options = !strip
+	source = https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.AppImage
+	source = ai.storyteller.materialcraft.svg
+	sha256sums = 1cc3939966d9bcbd780838d539ceaca740cc74a67fa2b465869cb50f89a4d1c0
+	sha256sums = 1753a39dcb2408d2feea41382d62d74c353fd7eaf26cd340fad99de6c483f749
+
+pkgname = materialcraft-appimage
