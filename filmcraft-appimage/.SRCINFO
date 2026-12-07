@@ -1,6 +1,6 @@
 pkgbase = filmcraft-appimage
 	pkgdesc = Video editing, color and sound; an open-source, clean-room reimplementation of Adobe Premiere Pro, rebuilt in pure Rust
-	pkgver = 0.21.0
+	pkgver = 0.21.1
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = filmcraft-appimage
 	provides = filmcraft
 	conflicts = filmcraft-bin
 	options = !strip
-	source = https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage
+	source = https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage
 	source = ai.storyteller.filmcraft.svg
-	sha256sums = 3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5
+	sha256sums = 02e4ac0b63d67caaa941bdebac69408639dcd248995f1a19d525b6bbc90c91c8
 	sha256sums = e938e6f4962d479ab832293d525a2d4a356ff92e094fd613c4ffa04ae01fe22e
 
 pkgname = filmcraft-appimage

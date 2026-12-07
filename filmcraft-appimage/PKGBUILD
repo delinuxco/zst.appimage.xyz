@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=filmcraft-appimage
 _pkgname=filmcraft
-pkgver="0.21.0"
+pkgver="0.21.1"
 pkgrel=1
 pkgdesc="Video editing, color and sound; an open-source, clean-room reimplementation of Adobe Premiere Pro, rebuilt in pure Rust"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5'
+    '02e4ac0b63d67caaa941bdebac69408639dcd248995f1a19d525b6bbc90c91c8'
     'e938e6f4962d479ab832293d525a2d4a356ff92e094fd613c4ffa04ae01fe22e'
 )
 
