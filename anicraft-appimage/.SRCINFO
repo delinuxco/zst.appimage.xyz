@@ -1,0 +1,20 @@
+pkgbase = anicraft-appimage
+	pkgdesc = 2D vector animation studio
+	pkgver = 0.3.0
+	pkgrel = 1
+	url = https://getartcraft.com/
+	arch = x86_64
+	license = apache-2.0
+	license = MIT
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = anicraft
+	conflicts = anicraft-bin
+	options = !strip
+	source = https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.AppImage
+	source = ai.storyteller.anicraft.svg
+	sha256sums = 2f6ed01e0e4ffa17c5d771227836113e0323a806ee0a7d8be3530a000322c911
+	sha256sums = b75c5210b5b085280de077a308bd297779aec639212c3b1b113fb8e06fd6a7f0
+
+pkgname = anicraft-appimage
