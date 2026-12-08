@@ -1,6 +1,6 @@
 pkgbase = artcraft-suite
 	pkgdesc = A simple meta-package to install ArtCraft apps
-	pkgver = 1.6
+	pkgver = 1.7
 	pkgrel = 1
 	url = https://delinux.co
 	arch = x86_64
@@ -21,5 +21,8 @@ pkgbase = artcraft-suite
 	depends = texturecraft-appimage
 	depends = mailcraft-appimage
 	depends = artcraft-appimage
+	depends = materialcraft-appimage
+	depends = anicraft-appimage
+	depends = craft-anything-appimage
 
 pkgname = artcraft-suite
