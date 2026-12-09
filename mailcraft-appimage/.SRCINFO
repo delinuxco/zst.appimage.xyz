@@ -1,6 +1,6 @@
 pkgbase = mailcraft-appimage
 	pkgdesc = An open-source mail, calendar, contacts and tasks program, written from scratch in Rust.
-	pkgver = 0.16.0
+	pkgver = 0.17.0
 	pkgrel = 1
 	url = https://ucscaregroup.co.uk/
 	arch = x86_64
@@ -13,9 +13,9 @@ pkgbase = mailcraft-appimage
 	conflicts = mailcraft
 	conflicts = mailcraft-bin
 	options = !strip
-	source = https://github.com/UCS-Care-Group/mailcraft/releases/download/v0.16.0/mailcraft-0.16.0-linux-x86_64.AppImage
+	source = https://github.com/UCS-Care-Group/mailcraft/releases/download/v0.17.0/mailcraft-0.17.0-linux-x86_64.AppImage
 	source = io.github.billsecond.mailcraft.svg
-	sha256sums = 2e489c91f3c691b905635405c254b65ab0326ad53c504340be27b6335b6d1edc
+	sha256sums = c7361adf7674d25424492cef2a35a2cd9244448bebd88a9eaa78bed49afa1059
 	sha256sums = a3184ed3d81bd8c79e3914ebeac08847d7459b6d45328f5f9398e943f4c4a5f4
 
 pkgname = mailcraft-appimage
