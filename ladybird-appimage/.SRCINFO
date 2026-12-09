@@ -1,6 +1,6 @@
 pkgbase = ladybird-appimage
 	pkgdesc = Ladybird is a new browser engine built from scratch.
-	pkgver = 2026.49.2
+	pkgver = 2026.50.0
 	pkgrel = 1
 	url = https://ladybird.org/
 	arch = x86_64
@@ -11,7 +11,7 @@ pkgbase = ladybird-appimage
 	provides = ladybird
 	conflicts = ladybird-bin
 	options = !strip
-	source = https://download.ladybird.org/linux/2026.49.2/ladybird-2026.49.2-Linux-x86_64.AppImage
-	sha256sums = c9217476ab286d105900f7b3da5cf18e22bd663cb43d9bfa048ba54a995d0dc7
+	source = https://download.ladybird.org/linux/2026.50.0/ladybird-2026.50.0-Linux-x86_64.AppImage
+	sha256sums = 4f1fec395ec1051d0beb8d28b34299f716155f629d3728af3ab9fdc769557946
 
 pkgname = ladybird-appimage
