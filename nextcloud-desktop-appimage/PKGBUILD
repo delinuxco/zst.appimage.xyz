@@ -7,7 +7,7 @@
 pkgname=nextcloud-desktop-appimage
 _pkgname=nextcloud-desktop
 pkgver=35.0.5
-pkgrel=1
+pkgrel=2
 pkgdesc="Use the desktop clients to keep your files synchronized between your Nextcloud server and your desktop."
 arch=('x86_64')
 url="https://nextcloud.com/"
@@ -30,7 +30,7 @@ _install_path="${_install_dir}/${_pkgname}.AppImage"
 _desktop_file="com.nextcloud.desktopclient.nextcloud.desktop"
 
 # Inside the AppImage, what is the name of the icon file?
-_icon_file="Nextcloud.svg"
+_icon_file="com.nextcloud.desktopclient.nextcloud.svg"
 ###############################################################################
 
 depends=(
