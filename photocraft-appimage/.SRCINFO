@@ -1,6 +1,6 @@
 pkgbase = photocraft-appimage
 	pkgdesc = Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust
-	pkgver = 0.24.4
+	pkgver = 0.24.5
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = photocraft-appimage
 	provides = photocraft
 	conflicts = photocraft-bin
 	options = !strip
-	source = https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.AppImage
+	source = https://github.com/storytold/photocraft/releases/download/v0.24.5/photocraft-0.24.5-linux-x86_64.AppImage
 	source = ai.storyteller.photocraft.svg
-	sha256sums = f0ee15cde4ca3b9882477d26b6e7445905ee830ebf71e2d6a98f526a674a2c27
+	sha256sums = 61d3b23aaddc0208bfcefbf06b837aefe1c6b67902ebb3659041ca6d282d600c
 	sha256sums = 4a433d796f45167f128241f025c1bb0f90fc096324651f6c765a7233a567fff4
 
 pkgname = photocraft-appimage
