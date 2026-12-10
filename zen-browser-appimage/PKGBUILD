@@ -6,8 +6,8 @@
 ###############################################################################
 pkgname=zen-browser-appimage
 _pkgname=zen-browser
-pkgver=1.25.3
-_pkgver=1.25.1b
+pkgver=1.26.2
+_pkgver=1.26b
 pkgrel=1
 pkgdesc="Experience tranquility while browsing the web without people tracking you!."
 arch=('x86_64')
@@ -55,7 +55,7 @@ source=(
 )
 
 sha256sums=(
-    '96c62138995ebc5f13fd7c97bec8a0871848bc78dd732dcc88898e4010405644'
+    'b6788211701a4d93430e0c1654ad44100258beb67136b18047c50e4a4f23ef46'
     'aba65db8d8a2c70697b16ed0cdd7b3c5a27e6fc781b3413fb07bc55c4813c3f2'
     'da2b173b0e3e00e6e135ec3269589d48fa9be74ec1b0799ecb34a2f6a3d6f891'
 )
