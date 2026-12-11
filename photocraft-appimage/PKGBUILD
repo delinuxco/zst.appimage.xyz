@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=photocraft-appimage
 _pkgname=photocraft
-pkgver="0.24.5"
+pkgver="0.24.6"
 pkgrel=1
 pkgdesc="Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '61d3b23aaddc0208bfcefbf06b837aefe1c6b67902ebb3659041ca6d282d600c'
+    '997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa'
     '4a433d796f45167f128241f025c1bb0f90fc096324651f6c765a7233a567fff4'
 )
 
