@@ -1,6 +1,6 @@
 pkgbase = obs-studio-appimage
 	pkgdesc = OBS Studio - Free and open source software for live streaming and screen recording.
-	pkgver = 33.0.1
+	pkgver = 33.0.3
 	pkgrel = 1
 	url = https://obsproject.com/
 	arch = x86_64
@@ -14,9 +14,9 @@ pkgbase = obs-studio-appimage
 	conflicts = obs-studio-git
 	conflicts = obs-studio-bin
 	options = !strip
-	source = https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.1-1%402026-11-01_1793557599/OBS_Studio-33.0.1-1-anylinux-x86_64.AppImage
+	source = https://github.com/pkgforge-dev/OBS-Studio-AppImage/releases/download/33.0.3-1%402026-12-02_1796196858/OBS_Studio-33.0.3-1-anylinux-x86_64.AppImage
 	source = com.obsproject.Studio.svg
-	sha256sums = d48393532beb1719c5da3d559cacc427fcf9c0d6f73035aebc6f57c36c562a0a
+	sha256sums = de91926212ac3303f227861ad466ba93ce7c7526f0563ea4f1016b244a54476e
 	sha256sums = d2c58122b673dbc975fc9e7012d6159ca6ef3557125cf04256bca583dd09d6fa
 
 pkgname = obs-studio-appimage
