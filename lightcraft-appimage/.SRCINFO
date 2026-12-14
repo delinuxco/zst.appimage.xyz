@@ -1,6 +1,6 @@
 pkgbase = lightcraft-appimage
 	pkgdesc = Photo library and raw development; an open-source, clean-room reimplementation of Adobe Lightroom, rebuilt in pure Rust
-	pkgver = 0.22.0
+	pkgver = 0.23.0
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = lightcraft-appimage
 	provides = lightcraft
 	conflicts = lightcraft-bin
 	options = !strip
-	source = https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage
+	source = https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.AppImage
 	source = ai.storyteller.lightcraft.svg
-	sha256sums = ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3
+	sha256sums = 3ff667803365f92868a20ca3ae9f71fbb3de51c36f677cf62eea96bfde123606
 	sha256sums = a36640036befee2483a8cef056472502b44e4de430364104dedc8ee17660e7a6
 
 pkgname = lightcraft-appimage

@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=lightcraft-appimage
 _pkgname=lightcraft
-pkgver="0.22.0"
+pkgver="0.23.0"
 pkgrel=1
 pkgdesc="Photo library and raw development; an open-source, clean-room reimplementation of Adobe Lightroom, rebuilt in pure Rust"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    'ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3'
+    '3ff667803365f92868a20ca3ae9f71fbb3de51c36f677cf62eea96bfde123606'
     'a36640036befee2483a8cef056472502b44e4de430364104dedc8ee17660e7a6'
 )
 
