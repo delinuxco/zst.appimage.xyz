@@ -6,8 +6,8 @@
 ###############################################################################
 pkgname=blender-appimage
 _pkgname=blender
-pkgver=5.3.0
-pkgrel=2
+pkgver=5.3.1
+pkgrel=1
 pkgdesc="Free and open source 3D creation suite."
 arch=('x86_64')
 url=https://www.blender.org
@@ -19,7 +19,8 @@ conflicts=('blender-bin')
 _appimage_filename="${_pkgname}-${pkgver}-${arch}.AppImage"
 
 # The source URL to download AppImage
-_source_url="https://github.com/Lethja/blender-appimage/releases/download/2026-11-12/${_pkgname}-${pkgver}-${arch}.AppImage"
+_source_url="https://github.com/Lethja/blender-appimage/releases/download/2026-12-16/${_pkgname}-${pkgver}-${arch}.AppImage"
+#             https://github.com/Lethja/blender-appimage/releases/download/2026-12-16/blender-5.3.1-x86_64.AppImage
 
 # Where the file will live in your system (Standard is /opt/appimages/)
 _install_dir="/opt/appimages"
@@ -49,7 +50,7 @@ options=(!strip)
 
 # All source files in root directory of PKGBUILD must be listed and with corresponding sha256/md5 sums
 source=("${_source_url}")
-sha256sums=('c863ea78673e737de9f7ed806ca44f796ed8478808576c5015a2cdb3b6c3d09e')
+sha256sums=('5391e4fe4bba983c7ce59d761fb0d47f8a6a5475b2630d1c07c4cd78514e83ad')
 
 prepare() {
   
