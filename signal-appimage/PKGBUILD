@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname="signal-appimage"
 _pkgname="signal"
-pkgver="8.36.0"
+pkgver="8.38.0"
 pkgrel=1
 pkgdesc="Signal is a free, open-source messaging application that focuses on strong privacy and security."
 arch=('x86_64')
@@ -45,7 +45,7 @@ source=("${_source_url}"
         "${_desktop_file}"
 )
 
-sha256sums=('76a653c8b38d8b9c7f48403c4bedbb69f99c3aa1e19062440a9996a40a7a07fc'
+sha256sums=('e30880f87d7eeabf80b2a37e077ea334722a657777b6e30157233d467f6ab9cc'
             '6315479d8b69a4abdd7c8c6e3e127ae03ea38cc55eb087273523c8bca6d2f751'
             '39b03119ff111e44549f3e6ba3b3be729f1fadd3e95bb8162c45e08bc28def1f')
 
