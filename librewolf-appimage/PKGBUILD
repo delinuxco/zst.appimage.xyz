@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=librewolf-appimage
 _pkgname=librewolf
-pkgver="161.0"
+pkgver="162.0.1"
 pkgrel=1
 pkgdesc="A custom version of Firefox, focused on privacy, security and freedom."
 arch=('x86_64')
@@ -56,7 +56,7 @@ source=(
     "${_desktop_file}"
 )
 sha256sums=(
-    'f3a4a8b185004976a01679a7a2abb597fe078c0c692b7d014bce78ac19e99033'
+    '30815144ebee1fe815d3d61dba880129cbf996a2f9ce94c31a260e3a55ed12b1'
     'd6789d90b6eac010942bb231e286e08e3a2c438de01aac8b87f02d6a124fd00b'
     '9798c311e50630c28ec642a99d6bdc13aff4d739e4386c355fd0fc98e8bb3a1e'
 )

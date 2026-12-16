@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=kdenlive-appimage
 _pkgname=kdenlive
-pkgver=26.08.3
+pkgver=26.12.0
 pkgrel=1
 pkgdesc="Kdenlive is a video editing application with support for many audio and video formats."
 arch=('x86_64')
@@ -22,7 +22,7 @@ conflicts=(
 _appimage_filename="${_pkgname}-${pkgver}-${arch}.AppImage"
 
 # The source URL to download AppImage
-_source_url="https://mirrors.ocf.berkeley.edu/kde/stable/kdenlive/26.08/linux/${_pkgname}-${pkgver}-${arch}.AppImage"
+_source_url="https://mirrors.ocf.berkeley.edu/kde/stable/kdenlive/26.12/linux/${_pkgname}-${pkgver}-${arch}.AppImage"
 
 # Where the file will live in your system (Standard is /opt/appimages/)
 _install_dir="/opt/appimages"
@@ -52,7 +52,7 @@ options=(!strip)
 
 # All source files in root directory of PKGBUILD must be listed and with corresponding sha256/md5 sums
 source=("${_source_url}")
-sha256sums=('2c8322edfc86605e4c98a78a019310d9b4fc46bb8e94e6fe313dc7dd987e7671')
+sha256sums=('a0efae4698e10fff8dbbeba62c233ef0a401274ead6f66d09a205a014d32ae94')
 
 prepare() {
 
