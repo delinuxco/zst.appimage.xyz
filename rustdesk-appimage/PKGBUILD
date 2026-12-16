@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=rustdesk-appimage
 _pkgname=rustdesk
-pkgver="1.5.3"
+pkgver="1.5.5"
 pkgrel=1
 pkgdesc="RustDesk is a full-featured open source remote control alternative for self-hosting and security with minimal configuration.This version will not run unattended as a service.."
 arch=('x86_64')
@@ -51,7 +51,7 @@ options=(!strip)
 
 # All source files in root directory of PKGBUILD must be listed and with corresponding sha256/md5 sums
 source=("${_source_url}")
-sha256sums=('ff7fff208fed218fc9f895457a36cc2dd31fefbfae0461a27b54f3d391204506')
+sha256sums=('9ba9e4f84956ddbe72199876d2b14380eadef4c604a0e6d203367c0a91a46df3')
 
 prepare() {
 

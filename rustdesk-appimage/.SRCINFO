@@ -1,6 +1,6 @@
 pkgbase = rustdesk-appimage
 	pkgdesc = RustDesk is a full-featured open source remote control alternative for self-hosting and security with minimal configuration.This version will not run unattended as a service..
-	pkgver = 1.5.3
+	pkgver = 1.5.5
 	pkgrel = 1
 	url = https://rustdesk.com/
 	arch = x86_64
@@ -13,7 +13,7 @@ pkgbase = rustdesk-appimage
 	conflicts = rustdesk
 	conflicts = rustdesk-bin
 	options = !strip
-	source = https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.AppImage
-	sha256sums = ff7fff208fed218fc9f895457a36cc2dd31fefbfae0461a27b54f3d391204506
+	source = https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage
+	sha256sums = 9ba9e4f84956ddbe72199876d2b14380eadef4c604a0e6d203367c0a91a46df3
 
 pkgname = rustdesk-appimage

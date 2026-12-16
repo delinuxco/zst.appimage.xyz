@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname="rclone-manager-appimage"
 _pkgname="rclone-manager"
-pkgver="0.3.6"
+pkgver="0.3.8"
 pkgrel=1
 pkgdesc="Open source RGB lighting control that doesn't depend on manufacturer software."
 arch=('x86_64')
@@ -16,11 +16,11 @@ provides=('rclone-manager')
 conflicts=('rclone-manager-bin')
 
 # The filename as it appears in the download URL (e.g., app-1.0.0-x86_64.AppImage)
-_appimage_filename="RClone.Manager_${pkgver}_amd64.AppImage"
+_appimage_filename="rclone-manager-${pkgver}-linux-x64.AppImage"
 
 # The source URL
-_source_url="https://github.com/Zarestia-Dev/rclone-manager/releases/download/v${pkgver}/RClone.Manager_${pkgver}_amd64.AppImage"
-#            https://github.com/Zarestia-Dev/rclone-manager/releases/download/v0.3.2/RClone.Manager_0.3.2_amd64.AppImage
+_source_url="https://github.com/Zarestia-Dev/rclone-manager/releases/download/v${pkgver}/rclone-manager-${pkgver}-linux-x64.AppImage"
+#            https://github.com/Zarestia-Dev/rclone-manager/releases/download/v0.3.8/rclone-manager-0.3.8-linux-x64.AppImage
 
 # Where the file will live in your system (Standard is /opt/appimages/)
 _install_dir="/opt/appimages"
@@ -46,7 +46,7 @@ source=("${_source_url}"
         "${_desktop_file}"
 )
 
-sha256sums=('bf2da1c3c8346477a218241879b0e4f5bfe86e9b2a1510466c0273cfb2d4bd9a'
+sha256sums=('d41e5456255a6b9cfb99a19016f4a9db10caea2647fc9e514f6de93fe7a752bb'
             '67203b8822e439e7e3bc04fb5f3ccc2fd8d65e61015613ece50d327ee73006c9'
             '0c137783ef13ec8501176218778536bde053a34f84c3d8b3b3926e9b8205582c')
 
