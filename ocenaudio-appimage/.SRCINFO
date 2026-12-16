@@ -1,6 +1,6 @@
 pkgbase = ocenaudio-appimage
 	pkgdesc = Easy, fast and powerful audio editor.
-	pkgver = 3.22.3
+	pkgver = 3.22.4
 	pkgrel = 1
 	url = https://ocenaudio.com/
 	arch = x86_64
@@ -14,7 +14,7 @@ pkgbase = ocenaudio-appimage
 	source = https://www.ocenaudio.com/downloads/index.php/ocenaudio_appimage.AppImage
 	source = ocenaudio.desktop
 	source = ocenaudio.svg
-	sha256sums = d0be4e553abe7983fe53f9de11513765f7c2af2a8ece32913eac3af7f01507c2
+	sha256sums = da8bc4109d850c646f84600a3a4d5a19c450577d948d78c8949407e24b605c49
 	sha256sums = 1158d04570266c71f82085425a5fa418da21b36d7573dc2063cb59ba82ebf1d9
 	sha256sums = c3a19968178927b28950b3c1444e680cb8584a292f30958d6d6b05b504eed148
 
