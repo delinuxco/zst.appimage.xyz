@@ -1,0 +1,22 @@
+pkgbase = localsend-appimage
+	pkgdesc = add your package description here.
+	pkgver = 1.19.0
+	pkgrel = 2
+	url = https://example.com/
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = localsend
+	conflicts = localsend
+	conflicts = localsend-bin
+	options = !strip
+	source = https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.AppImage
+	source = localsend.svg
+	source = org.localsend.localsend_app.desktop
+	sha256sums = e72ce88383a32beec9701583c22e298037f7683f9590cea7b3a281f58c2ec2b3
+	sha256sums = 367d71d2353542b5f23d58b57035f76eff92a062bded32a31b16050ea22701f9
+	sha256sums = 09f0943ebd0438b6bd3f34dbca92925c1341b14b9ce697544d8a42008aa12e33
+
+pkgname = localsend-appimage

@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=localsend-appimage
 _pkgname=LocalSend
-pkgver="1.18.2"
+pkgver="1.19.0"
 pkgrel=2
 pkgdesc="add your package description here."
 arch=('x86_64')
@@ -55,7 +55,7 @@ source=(
     "${_desktop_file}"
 )
 sha256sums=(
-    '19f21613d1834f6caa69517113670461a3f10b80a2a315f86548c0663d9c0aaf'
+    'e72ce88383a32beec9701583c22e298037f7683f9590cea7b3a281f58c2ec2b3'
     '367d71d2353542b5f23d58b57035f76eff92a062bded32a31b16050ea22701f9'
     '09f0943ebd0438b6bd3f34dbca92925c1341b14b9ce697544d8a42008aa12e33'
 )
