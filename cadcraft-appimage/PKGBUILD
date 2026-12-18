@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=cadcraft-appimage
 _pkgname=cadcraft
-pkgver="0.21.0"
+pkgver="0.22.1"
 pkgrel=1
 pkgdesc="A computer-aided design and drafting — an open-source, clean-room AutoCAD"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    'ff4123478f18e5a7e9d0678c1dd9131ede72868f2bfd4201e09b89be9c5c75ee'
+    '29bb67253e8ca5e07b608455a26ea62a92d6a3ef1dfa00711d3669ee6b4ac8fb'
     '9617f0cf9c73d9ef65a1507aeba3f30ab2bc455f8a16f715a52d4a95f12669ce'
 )
 

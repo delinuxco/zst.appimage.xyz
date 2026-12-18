@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=solidcraft-appimage
 _pkgname=solidcraft
-pkgver="0.66.0"
+pkgver="0.67.1"
 pkgrel=1
 pkgdesc="Open-source parametric CAD, built in Rust."
 arch=('x86_64')
@@ -55,7 +55,7 @@ source=(
 )
 
 sha256sums=(
-    '48fee70cdc127a741919b9ff8473a76ea4aef027f4d56b561b63bc6ae08a5db1'
+    '665fadb9f3db1bf20acdd95ae1978c9fde9329ef0ebf78ce617775604de4f77f'
     '73c93b0149cdbb59df4563744b56f9d51242c8b75f3b3144d70726c48dfc895b'
 )
 
