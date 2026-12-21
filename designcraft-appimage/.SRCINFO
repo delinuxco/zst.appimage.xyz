@@ -1,6 +1,6 @@
 pkgbase = designcraft-appimage
 	pkgdesc = An open-source, clean-room reimplementation of Adobe InDesign
-	pkgver = 0.22.0
+	pkgver = 0.23.0
 	pkgrel = 1
 	url = https://getartcraft.com/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = designcraft-appimage
 	provides = designcraft
 	conflicts = designcraft-bin
 	options = !strip
-	source = https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage
+	source = https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.AppImage
 	source = ai.storyteller.designcraft.svg
-	sha256sums = f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4
+	sha256sums = b654d12d032decf5a33d5ed9a06dd8843bf966318c1c712d74fc5b55cbd80d26
 	sha256sums = dc1cfa152874f8acb799ef6be3b3477f21b37c1780000acf942ad62fb99fbb4d
 
 pkgname = designcraft-appimage

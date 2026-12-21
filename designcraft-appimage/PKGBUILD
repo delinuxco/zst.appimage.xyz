@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=designcraft-appimage
 _pkgname=designcraft
-pkgver="0.22.0"
+pkgver="0.23.0"
 pkgrel=1
 pkgdesc="An open-source, clean-room reimplementation of Adobe InDesign"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    'f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4'
+    'b654d12d032decf5a33d5ed9a06dd8843bf966318c1c712d74fc5b55cbd80d26'
     'dc1cfa152874f8acb799ef6be3b3477f21b37c1780000acf942ad62fb99fbb4d'
 )
 
