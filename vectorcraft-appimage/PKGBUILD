@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=vectorcraft-appimage
 _pkgname=vectorcraft
-pkgver="0.26.0"
+pkgver="0.27.0"
 pkgrel=1
 pkgdesc="A fast, open-source, clean-room take on the Adobe Illustrator workflow."
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '91aafaa78d57a5bf69d249981e6bb2ab3c0e4796fe278945694ab2cdf649c558'
+    '1f99cde635864649b166400591ef5a98af1617a879666b5a85f359b090fc5f25'
     '47a442a33bf36c57e1026ce573ef14e6f15ad9c2e2fa3ffe780c3cc5a7ea57fb'
 )
 
