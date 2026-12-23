@@ -1,0 +1,20 @@
+pkgbase = stencilcraft-appimage
+	pkgdesc = An open-source, modern stencil and cutting-prep application
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://getartcraft.com/
+	arch = x86_64
+	license = apache-2.0
+	license = MIT
+	makedepends = desktop-file-utils
+	depends = fuse2
+	depends = fuse3
+	provides = stencil
+	conflicts = stencil-bin
+	options = !strip
+	source = https://github.com/storytold/stencilcraft/releases/download/v0.1.0/stencilcraft-0.1.0-linux-x86_64.AppImage
+	source = ai.storyteller.stencilcraft.svg
+	sha256sums = e5d3909f54c2a323280080c77f997164b493ee29b4a4ae83b3fe65246190d6de
+	sha256sums = 754da22b1a6b383a5c403e69ae7064e394f829176022b8557b5840e06800ad92
+
+pkgname = stencilcraft-appimage
