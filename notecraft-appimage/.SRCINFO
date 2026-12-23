@@ -1,6 +1,6 @@
 pkgbase = notecraft-appimage
 	pkgdesc = Notes as plain files, in plain folders
-	pkgver = 0.0.41
+	pkgver = 0.0.42
 	pkgrel = 1
 	url = https://github.com/AlienTechSoftware/notecraft/
 	arch = x86_64
@@ -12,9 +12,9 @@ pkgbase = notecraft-appimage
 	provides = notecraft
 	conflicts = notecraft-bin
 	options = !strip
-	source = https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.41/notecraft-0.0.41-linux-x86_64.AppImage
+	source = https://github.com/AlienTechSoftware/notecraft/releases/download/v0.0.42/notecraft-0.0.42-linux-x86_64.AppImage
 	source = com.alientechsoftware.notecraft.svg
-	sha256sums = 710dcae7ab19fdc14d31dca1b226bc79fedbd6c29c4bdac7ce08df0abbc9c3b4
+	sha256sums = 966396a747b77937d003897b0be62add8d495b6d3d023f22fce567bfaa8c2b20
 	sha256sums = 1d143ce36fafda432277c0feb1dee2868000a9ba5bae260e69d95418bccef048
 
 pkgname = notecraft-appimage
