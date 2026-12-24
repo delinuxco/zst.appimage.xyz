@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=stencilcraft-appimage
 _pkgname=stencilcraft
-pkgver="0.1.0"
+pkgver="0.1.1"
 pkgrel=1
 pkgdesc="An open-source, modern stencil and cutting-prep application"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    'e5d3909f54c2a323280080c77f997164b493ee29b4a4ae83b3fe65246190d6de'
+    '667d11534ff160a0f1a0dc6f46618886f394ebe1ca981bbcd41807d93f420937'
     '754da22b1a6b383a5c403e69ae7064e394f829176022b8557b5840e06800ad92'
 )
 
