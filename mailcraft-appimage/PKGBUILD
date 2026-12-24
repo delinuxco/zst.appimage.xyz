@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=mailcraft-appimage
 _pkgname=mailcraft
-pkgver="0.18.0"
+pkgver="0.19.0"
 pkgrel=1
 pkgdesc="An open-source mail, calendar, contacts and tasks program, written from scratch in Rust."
 arch=('x86_64')
@@ -55,7 +55,7 @@ source=(
 )
 
 sha256sums=(
-    '0553523a52f247d6963101e389ce2c6769be93b7996441b531f0c84bf273949d'
+    'd3d7555dda6c804132c63dbd8971bfe0c952d45a4152aaa7734af05ea82425af'
     'a3184ed3d81bd8c79e3914ebeac08847d7459b6d45328f5f9398e943f4c4a5f4'
 )
 
