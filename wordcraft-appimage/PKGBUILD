@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=wordcraft-appimage
 _pkgname=wordcraft
-pkgver="0.21.0"
+pkgver="0.22.0"
 pkgrel=1
 pkgdesc="An open-source, clean-room reimplementation of Microsoft Word"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    'caeeab2eb38eb289b556670c565f792bad98ffe587dba045f7a7c281e107f863'
+    '976e2aef6a73c3729927cb514b82968ff16f1710932f8f2ded6cc97d3277dd7b'
     '4e43313133b8d48ca124bf2a356a7113b252e7152ef8deed8ff6caa236544c11'
 )
 
