@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=notecraft-appimage
 _pkgname=notecraft
-pkgver="0.0.42"
+pkgver="0.0.44"
 pkgrel=1
 pkgdesc="Notes as plain files, in plain folders"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '966396a747b77937d003897b0be62add8d495b6d3d023f22fce567bfaa8c2b20'
+    'b1b3091218023f7603cc1547a13721924d3e50237b790301c96ad55f2ee5c661'
     '1d143ce36fafda432277c0feb1dee2868000a9ba5bae260e69d95418bccef048'
 )
 
