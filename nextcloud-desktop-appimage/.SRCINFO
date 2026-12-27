@@ -1,7 +1,7 @@
 pkgbase = nextcloud-desktop-appimage
 	pkgdesc = Use the desktop clients to keep your files synchronized between your Nextcloud server and your desktop.
-	pkgver = 35.0.5
-	pkgrel = 2
+	pkgver = 35.0.7
+	pkgrel = 1
 	url = https://nextcloud.com/
 	arch = x86_64
 	license = GPL-2.0-or-later
@@ -15,9 +15,9 @@ pkgbase = nextcloud-desktop-appimage
 	provides = nextcloud-client-cloudproviders
 	conflicts = nextcloud-client-cloudproviders
 	options = !strip
-	source = https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5-x86_64.AppImage
+	source = https://github.com/nextcloud-releases/desktop/releases/download/v35.0.7/Nextcloud-35.0.7-x86_64.AppImage
 	source = com.nextcloud.desktopclient.nextcloud.svg
-	sha256sums = 067f022e6aa5308b2bcea5711ed2f291c85e8a218f6fa73d566d590c934d66cf
+	sha256sums = a0534be99ab4d7c0166c73b9f0c764c572916908fd61055eccc0b1988b7c0c50
 	sha256sums = 42185e40c125989c320a8f3e1ab537056b1f633237f4daab75eb06e0215783cd
 
 pkgname = nextcloud-desktop-appimage
