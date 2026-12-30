@@ -6,7 +6,7 @@
 ###############################################################################
 pkgname=anicraft-appimage
 _pkgname=anicraft
-pkgver="0.3.0"
+pkgver="0.4.0"
 pkgrel=1
 pkgdesc="2D vector animation studio"
 arch=('x86_64')
@@ -54,7 +54,7 @@ source=(
     "${_icon_file}"
 )
 sha256sums=(
-    '2f6ed01e0e4ffa17c5d771227836113e0323a806ee0a7d8be3530a000322c911'
+    '5e0699ae4c7a91ecea39c05091e8d77cb02d5640f7cd7b5c817b916354f9cb88'
     'b75c5210b5b085280de077a308bd297779aec639212c3b1b113fb8e06fd6a7f0'
 )
 
